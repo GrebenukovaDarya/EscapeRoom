@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab8815ef2e77464a9c397cf718b2c1b, type: 3}
+  m_Name: Final_dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  lines:
+  - characterName: "\u041A\u0430\u043F\u0438\u0442\u0430\u043D"
+    text: "\u0421\u043F\u0430\u0441\u0438\u0431\u043E \u0437\u0430 \u043F\u043E\u043C\u043E\u0449\u044C!"
+    characterPortrait: {fileID: -6318278146282697164, guid: 062f75fe7e9246f4daad4274261fa4b7, type: 3}
+  - characterName: ASH
+    text: "\u0421\u043F\u0430\u0441\u0438\u0431\u043E \u0437\u0430 \u043F\u043E\u043C\u043E\u0449\u044C!"
+    characterPortrait: {fileID: 8411812121203411811, guid: 8045bf6c936bf0b4ea1dce870ca848f4, type: 3}
